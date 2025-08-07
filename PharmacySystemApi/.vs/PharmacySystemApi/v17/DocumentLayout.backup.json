@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\API PROJECTS\\PharmacySystemApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|d:\\api projects\\pharmacysystemapi\\pharmacysystemapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|solutionrelative:pharmacysystemapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|d:\\api projects\\pharmacysystemapi\\pharmacysystemapi\\controllers\\salesitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|solutionrelative:pharmacysystemapi\\controllers\\salesitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|d:\\api projects\\pharmacysystemapi\\pharmacysystemapi\\models\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|solutionrelative:pharmacysystemapi\\models\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|d:\\api projects\\pharmacysystemapi\\pharmacysystemapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|solutionrelative:pharmacysystemapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayman\\AppData\\Local\\Temp\\qsptsxrn..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|d:\\api projects\\pharmacysystemapi\\pharmacysystemapi\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|solutionrelative:pharmacysystemapi\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|d:\\api projects\\pharmacysystemapi\\pharmacysystemapi\\controllers\\midicenscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|solutionrelative:pharmacysystemapi\\controllers\\midicenscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|d:\\api projects\\pharmacysystemapi\\pharmacysystemapi\\dtos\\medicinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|solutionrelative:pharmacysystemapi\\dtos\\medicinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|d:\\api projects\\pharmacysystemapi\\pharmacysystemapi\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE7F54B2-5CBF-41F3-B952-AB758ECE3D93}|PharmacySystemApi\\PharmacySystemApi.csproj|solutionrelative:pharmacysystemapi\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\appsettings.json",
+              "RelativeDocumentMoniker": "PharmacySystemApi\\appsettings.json",
+              "ToolTip": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\appsettings.json*",
+              "RelativeToolTip": "PharmacySystemApi\\appsettings.json*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-25T11:10:41.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Medicine.cs",
+              "DocumentMoniker": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\Models\\Medicine.cs",
+              "RelativeDocumentMoniker": "PharmacySystemApi\\Models\\Medicine.cs",
+              "ToolTip": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\Models\\Medicine.cs",
+              "RelativeToolTip": "PharmacySystemApi\\Models\\Medicine.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:34:38.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "qsptsxrn..sql",
+              "DocumentMoniker": "C:\\Users\\ayman\\AppData\\Local\\Temp\\qsptsxrn..sql",
+              "ToolTip": "C:\\Users\\ayman\\AppData\\Local\\Temp\\qsptsxrn..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-19T08:14:51.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\Program.cs",
+              "RelativeDocumentMoniker": "PharmacySystemApi\\Program.cs",
+              "ToolTip": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\Program.cs",
+              "RelativeToolTip": "PharmacySystemApi\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T10:15:33.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SalesItemsController.cs",
+              "DocumentMoniker": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\Controllers\\SalesItemsController.cs",
+              "RelativeDocumentMoniker": "PharmacySystemApi\\Controllers\\SalesItemsController.cs",
+              "ToolTip": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\Controllers\\SalesItemsController.cs",
+              "RelativeToolTip": "PharmacySystemApi\\Controllers\\SalesItemsController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwCgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T12:46:16.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MedicineDto.cs",
+              "DocumentMoniker": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\Dtos\\MedicineDto.cs",
+              "RelativeDocumentMoniker": "PharmacySystemApi\\Dtos\\MedicineDto.cs",
+              "ToolTip": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\Dtos\\MedicineDto.cs",
+              "RelativeToolTip": "PharmacySystemApi\\Dtos\\MedicineDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T12:02:14.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SalesController.cs",
+              "DocumentMoniker": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\Controllers\\SalesController.cs",
+              "RelativeDocumentMoniker": "PharmacySystemApi\\Controllers\\SalesController.cs",
+              "ToolTip": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\Controllers\\SalesController.cs",
+              "RelativeToolTip": "PharmacySystemApi\\Controllers\\SalesController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T11:45:40.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MidicensController.cs",
+              "DocumentMoniker": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\Controllers\\MidicensController.cs",
+              "RelativeDocumentMoniker": "PharmacySystemApi\\Controllers\\MidicensController.cs",
+              "ToolTip": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\Controllers\\MidicensController.cs",
+              "RelativeToolTip": "PharmacySystemApi\\Controllers\\MidicensController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAqwEAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T08:26:38.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "PharmacySystemApi\\Controllers\\DashboardController.cs",
+              "ToolTip": "D:\\API PROJECTS\\PharmacySystemApi\\PharmacySystemApi\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "PharmacySystemApi\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T15:17:34.887Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

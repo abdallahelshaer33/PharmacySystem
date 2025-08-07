@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "arbJ2FQlBw8G+gPhmyiFUaue5yT+4DU/Sy4Yqst+fa0=",
+  "Source": "PharmacySystemApi",
+  "BasePath": "_content/PharmacySystemApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

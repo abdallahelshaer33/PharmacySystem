@@ -1,0 +1,18 @@
+# Angular build
+PharmacyManagementSystemAngular/node_modules/
+PharmacyManagementSystemAngular/dist/
+
+# .NET build
+PharmacySystemApi/bin/
+PharmacySystemApi/obj/
+
+# User/IDE
+*.user
+*.suo
+.vscode/
+
+# Logs
+*.log
+
+# Env
+*.env
